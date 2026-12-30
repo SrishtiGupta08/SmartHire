@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartHire</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <button id="toggle" aria-label="Collapse menu"><i data-lucide="menu"></i></button>
+    <a href="#dashboard"><i data-lucide="layout-dashboard"></i><span>Dashboard</span></a>
+    <a href="#analyzer"><i data-lucide="file-text"></i><span>Analyzer</span></a>
+    <a href="#matcher"><i data-lucide="target"></i><span>Job matcher</span></a>
+    <a href="#jobs"><i data-lucide="briefcase"></i><span>Recommendations</span></a>
+    <a href="#skills"><i data-lucide="trending-up"></i><span>Skill gap</span></a>
+    <a href="#logout"><i data-lucide="log-out"></i><span>Log out</span></a>
+  </aside>
+  <main><p id="message" role="status"></p><div id="view"></div></main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

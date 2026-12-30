@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.db
+.env
+backend/uploads/*.pdf
+.venv/
+*.pyc
